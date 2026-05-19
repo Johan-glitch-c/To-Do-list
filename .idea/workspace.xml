@@ -1,0 +1,225 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="ALL" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="24703716-d989-4b28-afde-f79ffea2344e" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/.env" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/profiles_settings.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/db.sqlite3" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/manage.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tasks/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tasks/admin.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tasks/apps.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tasks/forms.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tasks/migrations/0001_initial.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tasks/migrations/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tasks/models.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tasks/tests.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tasks/views.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/todo_list/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/todo_list/asgi.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/todo_list/settings.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/todo_list/urls.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/todo_list/wsgi.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/.gitignore" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/.name" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/TODO List.iml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/TODO List.iml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/index.html" beforeDir="false" afterPath="$PROJECT_DIR$/templates/index.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/scripts.js" beforeDir="false" afterPath="$PROJECT_DIR$/todo_list/static/scripts.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/style.css" beforeDir="false" afterPath="$PROJECT_DIR$/todo_list/static/style.css" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="EmbeddingIndexingInfo">
+    <option name="cachedIndexableFilesCount" value="26" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="HTML File" />
+        <option value="Python Script" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;Johan-glitch-c&quot;
+  }
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/Johan-glitch-c/To-Do-list.git&quot;,
+    &quot;accountId&quot;: &quot;7d9f274e-4935-4f17-8060-bfd219a7fd3e&quot;
+  }
+}</component>
+  <component name="McpProjectServerCommands">
+    <commands />
+    <urls />
+  </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.0" />
+      <entry key="S2" value="1.0000012824634228" />
+      <entry key="S5" value="1.0128352554332944" />
+      <entry key="S10" value="1.2953754695535782" />
+      <entry key="S30" value="3.460573467376514" />
+      <entry key="S60" value="5.608023037283144" />
+      <entry key="M2" value="8.819440414578242" />
+      <entry key="M5" value="17.38551126857982" />
+      <entry key="M10" value="35.50163169514532" />
+      <entry key="M15" value="56.798184957379675" />
+      <entry key="M30" value="113.50878461270986" />
+      <entry key="H1" value="178.11522579336815" />
+      <entry key="H2" value="229.42577920642685" />
+      <entry key="H4" value="262.19183760679584" />
+      <entry key="D1" value="294.06267581880047" />
+      <entry key="W1" value="299.99674743438135" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="1.2689709186578052E-116" />
+      <entry key="MS500" value="6.617444900424191E-24" />
+      <entry key="S2" value="1.603882627971103E-6" />
+      <entry key="S5" value="0.004809157864628582" />
+      <entry key="S10" value="0.06934809200424555" />
+      <entry key="S30" value="0.41086251263486295" />
+      <entry key="S60" value="0.6451635198865285" />
+      <entry key="M2" value="0.873818759909502" />
+      <entry key="M5" value="1.7397922003024957" />
+      <entry key="M10" value="4.271363078305723" />
+      <entry key="M15" value="7.220983886255083" />
+      <entry key="M30" value="14.542129778521346" />
+      <entry key="H1" value="22.27648818664365" />
+      <entry key="H2" value="28.130412409944405" />
+      <entry key="H4" value="31.770165237395393" />
+      <entry key="D1" value="35.249742425865534" />
+      <entry key="W1" value="35.89165011998581" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="0.44751253546398617" />
+      <entry key="MS500" value="0.851453707748945" />
+      <entry key="S2" value="0.960596420863599" />
+      <entry key="S5" value="0.9988181206680166" />
+      <entry key="S10" value="1.3290584882688172" />
+      <entry key="S30" value="3.799846256712786" />
+      <entry key="S60" value="6.1919213524834005" />
+      <entry key="M2" value="9.647521738006983" />
+      <entry key="M5" value="19.09118876921529" />
+      <entry key="M10" value="39.73858134246863" />
+      <entry key="M15" value="63.984072883988894" />
+      <entry key="M30" value="128.01899407381302" />
+      <entry key="H1" value="200.36825227598973" />
+      <entry key="H2" value="257.5416103367291" />
+      <entry key="H4" value="293.95382162169955" />
+      <entry key="D1" value="329.31091222260187" />
+      <entry key="W1" value="335.88817864413784" />
+    </decayedShown>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 8
+}</component>
+  <component name="ProjectId" id="3DwejxVywY5MNSF7Z6QRdHb2XI1" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;DefaultHtmlFileTemplate&quot;: &quot;HTML File&quot;,
+    &quot;Django Server.TODO List.executor&quot;: &quot;Run&quot;,
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.MCP Project settings loaded&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.OpenDjangoStructureViewOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.pycharm.django.structure.promotion.once.per.project&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
+    &quot;com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1&quot;: &quot;true&quot;,
+    &quot;django.template.preview.state&quot;: &quot;SHOW_EDITOR&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
+    &quot;junie.onboarding.icon.badge.shown&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;to.speed.mode.migration.done&quot;: &quot;true&quot;,
+    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
+  }
+}</component>
+  <component name="RecentsManager">
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="C:\Users\ASUS\Desktop\TODO List\todo_list" />
+      <recent name="C:\Users\ASUS\Desktop\TODO List\static" />
+      <recent name="C:\Users\ASUS\Desktop\TODO List\templates" />
+    </key>
+  </component>
+  <component name="RunManager">
+    <configuration name="TODO List" type="Python.DjangoServer" factoryName="Django server">
+      <module name="TODO List" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+        <env name="DJANGO_SETTINGS_MODULE" value="todo_list.settings" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="" />
+      <option name="IS_MODULE_SDK" value="false" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="DEBUG_JUST_MY_CODE" value="false" />
+      <option name="RUN_TOOL" value="" />
+      <option name="launchJavascriptDebuger" value="false" />
+      <option name="port" value="8000" />
+      <option name="host" value="" />
+      <option name="additionalOptions" value="" />
+      <option name="browserUrl" value="" />
+      <option name="runTestServer" value="false" />
+      <option name="runNoReload" value="false" />
+      <option name="useCustomRunCommand" value="false" />
+      <option name="customRunCommand" value="" />
+      <method v="2" />
+    </configuration>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-js-predefined-d6986cc7102b-31caf2ab9e3c-JavaScript-PY-261.24374.152" />
+        <option value="bundled-python-sdk-c59985aa861c-c2ffad84badb-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-261.24374.152" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="24703716-d989-4b28-afde-f79ffea2344e" name="Changes" comment="" />
+      <created>1779197697522</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1779197697522</updated>
+      <workItem from="1779197698557" duration="876000" />
+      <workItem from="1779198675195" duration="1250000" />
+      <workItem from="1779215286152" duration="2985000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+</project>
